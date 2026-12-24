@@ -18,7 +18,7 @@ Designing web projects, server architectures, and clean backend systems.
 
 ### 🌐 Contact
 
-* 💬 **Telegram:** [@l1ratch](https://t.me/skr4tch) *(news channel — reach me via channel messages)*
+* 💬 **Telegram:** [@skr4tch](https://t.me/skr4tch) *(news channel — reach me via channel messages)*
 
 ---
 
