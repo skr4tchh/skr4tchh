@@ -23,5 +23,5 @@ Designing web projects, server architectures, and clean backend systems.
 ---
 
 <p align="center">
-  <img src="./assets/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+  <img src="./github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
 </p>
