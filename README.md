@@ -10,9 +10,10 @@ Backend developer & system builder.
 Designing web projects, server architectures, and clean backend systems.
 
 **Stack & Tools:**
-* **Languages:** JavaScript / TypeScript, Python, Java, Kotlin, Swift, C#
+* **Languages:** JavaScript / TypeScript, Java, Kotlin, Rust, PHP
 * **Backend & Web:** Node.js, Express, Fastify, Next.js
-* **Infra & DevOps:** Docker, PostgreSQL, Linux, OpenWrt, Nginx, Git
+* **Databases** RocksDB, MySQL, Redis
+* **Infra & DevOps:** Docker, Linux, OpenWrt, Nginx, Git
 
 ---
 
