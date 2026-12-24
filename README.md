@@ -1,16 +1,27 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&speed=35&pause=2000&color=00F7FF&center=true&vCenter=true&width=900&lines=%3E+boot+skr4tchh...;%3E+backend+developer+%26+system+builder;%3E+architecting+clean+systems;%3E+system+online." alt="Typing Banner" />
+</p>
 
-<!--
-**skr4tchh/skr4tchh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👤 About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Backend developer & system builder.  
+Designing web projects, server architectures, and clean backend systems.
+
+**Stack & Tools:**
+* **Languages:** JavaScript / TypeScript, Python, Java, Kotlin, Swift, C#
+* **Backend & Web:** Node.js, Express, Fastify, Next.js
+* **Infra & DevOps:** Docker, PostgreSQL, Linux, OpenWrt, Nginx, Git
+
+---
+
+### 🌐 Contact
+
+* 💬 **Telegram:** [@l1ratch](https://t.me/skr4tch) *(news channel — reach me via channel messages)*
+
+---
+
+<p align="center">
+  <img src="./assets/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
